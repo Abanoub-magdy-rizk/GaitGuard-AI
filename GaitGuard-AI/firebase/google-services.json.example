@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "472307244217",
+    "project_id": "gait-guard-fog",
+    "storage_bucket": "gait-guard-fog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:472307244217:android:197fdf408f0b8be1e88f68",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1_fog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzB_0v4-msHNi-pdcY_vPmJN_hFMljczE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

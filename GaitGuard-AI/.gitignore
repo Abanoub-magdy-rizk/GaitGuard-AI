@@ -1,0 +1,50 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# Android / iOS generated or local
+android/local.properties
+android/**/local.properties
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+*.jks
+*.keystore
+key.properties
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# Server runtime outputs
+server/uploads/
+server/datasets/
+server/trained_models/
+server/evaluations/
+server/mixed_training_batches/
+server/approved_training_data/
+
+# Large generated model artifacts (keep intentional models under ai/models or ai/ if needed)
+*.tflite.tmp
+*.onnx.tmp
